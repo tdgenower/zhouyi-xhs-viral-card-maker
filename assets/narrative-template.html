@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{HEXAGRAM_NAME}}爆款修改版</title>
+  <link rel="stylesheet" href="{{CSS_FILE}}">
+</head>
+<body>
+  <main class="deck">
+    <section class="page cover">
+      <div class="cover-meta">{{COVER_META}}</div>
+      <div class="side-title"><span>{{TRIGRAM_LABEL}}</span><strong>{{HEXAGRAM_NAME}}</strong></div>
+      <div class="cover-body">
+        <p class="eyebrow">周易 · {{LESSON_LABEL}}</p>
+        <h1>{{HEXAGRAM_NAME}}</h1>
+        <p class="subtitle">{{SUBTITLE}}</p>
+      </div>
+      <p class="cover-note">{{HOOK}}</p>
+    </section>
+
+    <section class="page">
+      <div class="page-no">01</div>
+      <header>
+        <p class="eyebrow">卦象与判断</p>
+        <h2>{{PAGE_1_TITLE}}</h2>
+      </header>
+      <div class="hex-card">
+        <div class="hexagram" aria-label="{{HEXAGRAM_NAME}}卦象">
+          {{HEXAGRAM_LINES}}
+        </div>
+        <div>
+          <strong>{{TRIGRAM_TEXT}}</strong>
+          <span>{{TRIGRAM_MEANING}}</span>
+        </div>
+      </div>
+      <article class="essay">
+        {{PAGE_1_PARAGRAPHS}}
+      </article>
+      <div class="keyword-bar">{{KEYWORDS}}</div>
+    </section>
+
+    <section class="page blue">
+      <div class="page-no">02</div>
+      <header>
+        <p class="eyebrow">书中叙事</p>
+        <h2>{{PAGE_2_TITLE}}</h2>
+      </header>
+      <article class="essay large">
+        {{PAGE_2_PARAGRAPHS}}
+      </article>
+      <div class="choice-flow">
+        {{FLOW_ITEMS}}
+      </div>
+      <p class="quiet-note">{{PAGE_2_NOTE}}</p>
+    </section>
+
+    <section class="page gold">
+      <div class="page-no">03</div>
+      <header>
+        <p class="eyebrow">{{PAGE_3_EYEBROW}}</p>
+        <h2>{{PAGE_3_TITLE}}</h2>
+      </header>
+      <article class="essay">
+        {{PAGE_3_PARAGRAPHS}}
+      </article>
+      <div class="three-cards">
+        {{THREE_CARDS}}
+      </div>
+    </section>
+
+    <section class="page">
+      <div class="page-no">04</div>
+      <header>
+        <p class="eyebrow">六爻速读</p>
+        <h2>{{PAGE_4_TITLE}}</h2>
+      </header>
+      <div class="yao-list">
+        {{YAO_ITEMS}}
+      </div>
+    </section>
+
+    <section class="page green">
+      <div class="page-no">05</div>
+      <header>
+        <p class="eyebrow">现代情境</p>
+        <h2>{{PAGE_5_TITLE}}</h2>
+      </header>
+      <article class="essay">
+        {{PAGE_5_PARAGRAPHS}}
+      </article>
+      <div class="three-cards">
+        {{MODERN_CARDS}}
+      </div>
+    </section>
+
+    <section class="page blue">
+      <div class="page-no">06</div>
+      <header>
+        <p class="eyebrow">小结</p>
+        <h2>{{PAGE_6_TITLE}}</h2>
+      </header>
+      <article class="essay large">
+        {{PAGE_6_PARAGRAPHS}}
+      </article>
+      <ul class="summary-list">
+        {{SUMMARY_ITEMS}}
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

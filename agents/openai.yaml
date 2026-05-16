@@ -1,0 +1,3 @@
+display_name: 周易爆款小红书卡片
+short_description: 从周易卦辞图片生成爆款文案、固定风格 HTML 和高清 PNG。
+default_prompt: 请根据我提供的周易卦辞图片，分析内容并生成爆款小红书文案、固定风格竖版 HTML+CSS、4x PNG 图片和发布文案。

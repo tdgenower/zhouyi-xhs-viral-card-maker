@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Render/runtime output
+*-render-pages/
+*-png-raw-large/
+.*-chrome-export/
+输出PNG*/
+输出HTML/*-render-pages/
+输出HTML/*-png-raw-large/
+输出HTML/.*-chrome-export/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Local archives
+*.zip
+*.7z
+*.rar
